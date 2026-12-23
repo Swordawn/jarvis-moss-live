@@ -4,9 +4,13 @@
 
 贾维斯刚要介绍热身动作，我插了一句，把运动时间缩到半小时，剩下的时间留给看书。接下来，我只问了一句，“那我有多少分钟能看书？”
 
-[▶ 在线观看 57 秒演示](https://swordawn.github.io/jarvis-moss-live/) · [下载视频](https://raw.githubusercontent.com/Swordawn/jarvis-moss-live/main/jarvis.mp4) · [中文字幕](./jarvis.srt)
+**[下载 57 秒有声演示 · 手机版 4.7 MB](https://raw.githubusercontent.com/Swordawn/jarvis-moss-live/main/mobile.mp4)**　·　[1080p 原片 31 MB](https://raw.githubusercontent.com/Swordawn/jarvis-moss-live/main/jarvis.mp4)　·　[中文字幕](./jarvis.srt)
 
-<a href="https://swordawn.github.io/jarvis-moss-live/"><img src="cover.jpg" width="300" alt="观看贾维斯语音演示"></a>
+### “等一下”之后的九秒钟
+
+[![插话片段的无声预览，点击下载完整有声演示](./interruption.gif)](https://raw.githubusercontent.com/Swordawn/jarvis-moss-live/main/mobile.mp4)
+
+*这是无声预览。点击画面下载有声版，可以听到两路声音短暂重叠，以及贾维斯停下来听完新安排的过程。*
 
 ## 这段对话里发生了什么
 
